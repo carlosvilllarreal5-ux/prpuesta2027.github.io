@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Propuesta para ELDED · CarlosRv</title>
+<meta name="description" content="Propuesta de Carlos Villarreal para manejar los canales de ELDED en 2027.">
+<!-- Vista previa al compartir el enlace (WhatsApp, Instagram, X, Discord...).
+     IMPORTANTE: cambia TU-SITIO.netlify.app por la dirección real de tu página. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CarlosRv">
+<meta property="og:title" content="Propuesta para ELDED · CarlosRv">
+<meta property="og:description" content="Me encargo de la estrategia y producción de tus canales para que tú te enfoques en crear. Meta 2027: videos de 1 millón de vistas.">
+<meta property="og:url" content="https://TU-SITIO.netlify.app/">
+<meta property="og:image" content="https://TU-SITIO.netlify.app/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logos CV × ELDED con el texto: Me encargo de la estrategia y producción para que tú te enfoques en crear">
+<meta property="og:locale" content="es_MX">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Propuesta para ELDED · CarlosRv">
+<meta name="twitter:description" content="Me encargo de la estrategia y producción de tus canales para que tú te enfoques en crear.">
+<meta name="twitter:image" content="https://TU-SITIO.netlify.app/preview.jpg">
+<meta name="theme-color" content="#7c3aed">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='28' fill='%237c3aed'/%3E%3Cpath d='M54 67 A23 23 0 1 1 54 33 L67 66 L81 29' fill='none' stroke='%23fff' stroke-width='9.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--card:rgba(18,16,24,.82);--text:#f4f2f8;--muted:#8b869a;--line:#2a2635;--pur:#a78bfa;--pur2:#7c3aed;color-scheme:dark;
+--spk:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 0C54 40 60 46 100 50C60 54 54 60 50 100C46 60 40 54 0 50C40 46 46 40 50 0Z'/%3E%3C/svg%3E")}
+html{scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:#000;color:var(--text);font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;min-height:100vh;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:radial-gradient(ellipse at 50% -10%,rgba(124,58,237,.16),transparent 60%),radial-gradient(480px circle at var(--mx,50%) var(--my,25%),rgba(124,58,237,.06),transparent 70%)}
+main{max-width:1040px;margin:0 auto;padding:28px 22px 110px}
+#pg{position:fixed;top:0;left:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--pur2),var(--pur));z-index:20;pointer-events:none}
+.ic{width:1em;height:1em;fill:currentColor;display:inline-block;vertical-align:-.12em}
+
+/* aurora */
+.aurora{position:fixed;inset:0;z-index:-2;pointer-events:none;overflow:hidden}
+.aurora i{position:absolute;border-radius:50%;filter:blur(80px);opacity:.22}
+.aurora i:nth-child(1){width:60vmax;height:60vmax;left:-15vmax;top:-20vmax;background:radial-gradient(circle,#7c3aed,transparent 65%);animation:fl1 26s ease-in-out infinite alternate}
+.aurora i:nth-child(2){width:50vmax;height:50vmax;right:-18vmax;top:18vh;background:radial-gradient(circle,#4c1d95,transparent 65%);animation:fl2 32s ease-in-out infinite alternate}
+.aurora i:nth-child(3){width:42vmax;height:42vmax;left:25vw;bottom:-22vmax;background:radial-gradient(circle,#a78bfa,transparent 65%);opacity:.12;animation:fl3 38s ease-in-out infinite alternate}
+@keyframes fl1{50%{transform:translate(22vw,16vh) scale(1.15)}100%{transform:translate(8vw,34vh) scale(.95)}}
+@keyframes fl2{50%{transform:translate(-26vw,-8vh) scale(1.2)}100%{transform:translate(-10vw,22vh) scale(.9)}}
+@keyframes fl3{50%{transform:translate(-20vw,-18vh) scale(1.25)}100%{transform:translate(18vw,-8vh)}}
+.bgs{position:absolute;color:#a78bfa;fill:currentColor;animation:sdrift var(--d,60s) ease-in-out infinite alternate}
+.bgs.a{width:300px;height:300px;right:6vw;top:8vh;opacity:.13;filter:blur(16px);--d:70s}
+.bgs.b{width:170px;height:170px;left:5vw;top:46vh;opacity:.12;filter:blur(9px);--d:55s}
+.bgs.c{width:90px;height:90px;right:18vw;bottom:12vh;opacity:.16;filter:blur(4px);--d:48s}
+@keyframes sdrift{50%{transform:translate(2.5vw,5vh) rotate(90deg) scale(1.12)}100%{transform:translate(-3vw,-4vh) rotate(180deg) scale(.95)}}
+
+/* nav */
+nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:70px}
+.logo{font-family:"Manrope",sans-serif;font-weight:800;letter-spacing:.01em}
+.logo i{font-style:normal;color:var(--pur);display:inline-block;animation:pulse 3s ease-in-out infinite}
+.logo i .ic{width:1.15em;height:1.15em;vertical-align:-.2em}
+.nr{display:flex;align-items:center}
+nav a.lk{color:var(--muted);text-decoration:none;font-size:.9rem;margin-left:18px;position:relative}
+nav a.lk:hover{color:var(--text)}
+nav a.lk::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:1px;background:var(--pur);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+nav a.lk:hover::after{transform:scaleX(1)}
+.btn{display:inline-block;padding:12px 28px;border-radius:10px;background:linear-gradient(135deg,var(--pur2),var(--pur));color:#fff;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:.95rem;font-family:inherit;transition:transform .2s,box-shadow .3s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 10px 28px -10px rgba(124,58,237,.7)}
+.btn.ghost{background:transparent;border:1px solid var(--line);margin-left:8px}
+.btn.ghost:hover{border-color:var(--pur);box-shadow:none}
+
+/* hero */
+.hero{position:relative;text-align:center;padding-top:10px}
+.hero::before{content:"";position:absolute;left:50%;top:-70px;width:min(820px,115%);height:440px;transform:translateX(-50%);background:radial-gradient(ellipse at center,rgba(124,58,237,.22),transparent 66%);z-index:-1;pointer-events:none}
+.badge{display:flex;width:max-content;max-width:100%;align-items:center;gap:8px;font-size:.8rem;font-weight:600;padding:6px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.16);background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.025));margin:0 auto 26px;color:#ddd6fe}
+.badge b{width:7px;height:7px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.6);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 8px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.hero h1{font-family:"Manrope",sans-serif;font-weight:800;max-width:960px;margin:0 auto 24px;font-size:clamp(2.2rem,7vw,4.4rem);line-height:1.08;letter-spacing:-.04em}
+.hero h1 span{display:block;background:linear-gradient(100deg,#f4f2f8 22%,#a78bfa 40%,#ede9fe 50%,#a78bfa 60%,#f4f2f8 78%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:shine 11s ease-in-out infinite}
+.hero h1 span+span{animation-delay:.7s}
+.hero h1 span:first-child{font-size:.5em;letter-spacing:-.025em;line-height:1.2;margin-bottom:.25em}
+.hero h1 em{font-style:italic;background:linear-gradient(95deg,#8b5cf6,#ddd6fe 50%,#8b5cf6);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;padding-right:.08em;animation:shine 11s ease-in-out .7s infinite}
+@keyframes shine{0%,100%{background-position:100% 0}50%{background-position:0 0}}
+.hero p{color:var(--muted);max-width:540px;margin:0 auto 34px;font-size:1rem}
+.hero p b{color:var(--text);font-weight:600}
+.hero>*{animation:up .8s cubic-bezier(.2,.7,.2,1) both}
+.hero>:nth-child(2){animation-delay:.1s}.hero>:nth-child(3){animation-delay:.2s}.hero>:nth-child(4){animation-delay:.3s}
+.hs{position:absolute;pointer-events:none;z-index:-1}
+.hs .ic{width:100%;height:100%;fill:url(#sg)}
+.hs.big{right:13%;top:46px;width:54px}.hs.big .ic{animation:spin 40s linear infinite;opacity:.8}
+.hs.t{width:14px}.hs.t .ic{fill:#c4b5fd;animation:tw2 4.5s ease-in-out infinite}
+.hs.t1{left:14%;top:40%}.hs.t2{right:22%;bottom:4%}.hs.t2 .ic{animation-delay:1.5s}.hs.t3{left:28%;bottom:0;width:10px}.hs.t3 .ic{animation-delay:3s}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes tw2{0%,100%{opacity:.2;transform:scale(.7)}50%{opacity:.9;transform:scale(1)}}
+
+/* logos */
+.lockup{display:inline-flex;align-items:center;gap:14px;margin-bottom:18px}
+.lk-t{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;flex:none}
+.lk-me{background:linear-gradient(135deg,#7c3aed,#a78bfa);box-shadow:0 18px 40px -16px rgba(124,58,237,.9),inset 0 1px 0 rgba(255,255,255,.3)}
+.lk-me svg{width:100%;height:100%}
+.cv-p{fill:none;stroke:#fff;stroke-width:9.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:100;stroke-dashoffset:100;animation:cvdraw 1.4s cubic-bezier(.6,0,.2,1) .3s forwards}
+@keyframes cvdraw{to{stroke-dashoffset:0}}
+.lk-ed{overflow:hidden;box-shadow:0 18px 44px -14px rgba(255,0,0,.75),inset 0 0 0 1px rgba(255,255,255,.18);animation:bob 5s ease-in-out infinite}
+.lk-ed img{width:100%;height:100%;display:block}
+.lk-x{font-family:"Manrope",sans-serif;font-weight:800;font-size:1.2rem;color:var(--muted)}
+@keyframes bob{50%{transform:translateY(-4px) rotate(-3deg)}}
+.up-ch{display:flex;align-items:center;gap:7px;font-size:.72rem;color:#fff;font-weight:700}
+.up-ch img{width:20px;height:20px;border-radius:50%}
+footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:26px}
+footer .fl{display:inline-flex;align-items:center;gap:8px}
+footer img{width:18px;height:18px;border-radius:5px}
+
+/* cuadro de 5 pasos */
+.board{margin:64px auto 120px;max-width:900px;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--card);backdrop-filter:blur(8px);box-shadow:0 40px 90px -45px rgba(124,58,237,.65)}
+.bar-top{display:flex;align-items:center;gap:7px;padding:12px 16px;border-bottom:1px solid var(--line);font-size:.78rem;color:var(--muted)}
+.bar-top i{width:9px;height:9px;border-radius:50%;background:#2f2a3d;flex:none}
+.bar-top span{margin-left:10px}
+.rm-foot{display:flex;justify-content:space-between;gap:12px;padding:12px 18px 14px;border-top:1px solid var(--line);font-size:.78rem;color:var(--muted)}
+.rm-foot b{color:#4ade80;font-weight:600;white-space:nowrap}
+.flow{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;padding:28px 20px 22px}
+.flow::before,.flow::after{content:"";position:absolute;top:53px;left:10%;right:10%;height:2px;border-radius:2px;background:var(--line)}
+.flow::after{background:linear-gradient(90deg,var(--pur2),var(--pur));transform-origin:left;animation:fillx 4s cubic-bezier(.4,0,.2,1) infinite}
+.st{position:relative;z-index:1;text-align:center;display:flex;flex-direction:column;align-items:center;gap:4px}
+.st>i{position:relative;font-style:normal;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;margin-bottom:10px;font-family:"Manrope",sans-serif;font-weight:800;color:#ddd6fe;background:#120f1a;border:2px solid var(--pur2);animation:lit 4s var(--dl) ease-in-out infinite}
+.st>i svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.st>i small{position:absolute;top:-5px;right:-5px;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:.66rem;color:#fff;background:linear-gradient(135deg,var(--pur2),var(--pur));border:2px solid #120f1a}
+@keyframes lit{0%,30%,100%{box-shadow:0 0 0 0 rgba(167,139,250,0);border-color:var(--pur2)}10%{box-shadow:0 0 0 6px rgba(167,139,250,.18),0 0 22px rgba(167,139,250,.6);border-color:#ede9fe}}
+.st b{font-size:.92rem;line-height:1.3}
+.st span{color:var(--muted);font-size:.8rem;line-height:1.4}
+.st em{font-style:normal;margin-top:6px;font-size:.7rem;font-weight:700;padding:3px 9px;border-radius:7px;background:rgba(167,139,250,.16);border:1px solid rgba(167,139,250,.4);color:#ede9fe}
+.chans{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:0 18px 20px}
+.chans span{display:inline-flex;align-items:center;gap:7px;font-size:.76rem;font-weight:600;padding:5px 12px;border-radius:999px;border:1px solid var(--line);color:#cfcbd9}
+.chans b{width:7px;height:7px;border-radius:50%;background:#4ade80}
+@media (max-width:700px){.flow{grid-template-columns:1fr;gap:16px;padding:22px 18px}.flow::before,.flow::after{top:48px;bottom:48px;left:43px;right:auto;width:2px;height:auto}.flow::after{transform-origin:top;animation-name:filly}.st{display:grid;grid-template-columns:52px 1fr;column-gap:14px;text-align:left;align-items:start}.st>i{grid-row:span 3;margin:0}.st em{justify-self:start;margin-top:2px}.rm-foot{flex-direction:column}}
+@keyframes fillx{0%{transform:scaleX(0)}70%,100%{transform:scaleX(1)}}
+@keyframes filly{0%{transform:scaleY(0)}70%,100%{transform:scaleY(1)}}
+
+/* secciones */
+h2{font-family:"Manrope",sans-serif;font-weight:800;font-size:1.6rem;letter-spacing:-.03em;margin:0 0 12px}
+h2::before{content:"";display:inline-block;width:.5em;height:.5em;margin-right:.4em;vertical-align:.08em;background:var(--pur);-webkit-mask:var(--spk) center/contain no-repeat;mask:var(--spk) center/contain no-repeat}
+.sub{color:var(--muted);margin:0 0 40px}
+
+/* así trabajaría tu canal */
+.need{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-bottom:130px}
+.nd{border:1px solid var(--line);border-radius:18px;background:var(--card);backdrop-filter:blur(8px);overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,border-color .25s}
+.nd:hover{transform:translateY(-4px);border-color:#3b3350}
+.nd-v{position:relative;height:132px;padding:16px;display:flex;flex-direction:column;justify-content:center;gap:7px;background:linear-gradient(150deg,#22104d,#0b0a10 75%);border-bottom:1px solid var(--line)}
+.nd-b{padding:18px 18px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.nd-b b{font-size:1.02rem}
+.nd-b p{margin:0;color:var(--muted);font-size:.86rem}
+.nd-b ul{margin:6px 0 0;padding:0;list-style:none;display:grid;gap:6px}
+.nd-b li{position:relative;padding-left:16px;font-size:.82rem;color:#dcd8e6;line-height:1.4}
+.nd-b li::before{content:"";position:absolute;left:0;top:.35em;width:8px;height:8px;background:var(--pur);-webkit-mask:var(--spk) center/contain no-repeat;mask:var(--spk) center/contain no-repeat}
+.up{font-size:.72rem;color:#cfcbd9;display:flex;justify-content:space-between}
+.upb{height:7px;border-radius:7px;background:rgba(255,255,255,.08);overflow:hidden}.upb i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#7c3aed,#a78bfa);transform-origin:left;animation:fillx 3.2s cubic-bezier(.4,0,.2,1) infinite}
+.okk{font-size:.7rem;color:#4ade80;font-weight:600}
+.thr{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.th3{aspect-ratio:16/9;border-radius:7px;position:relative;border:1px solid rgba(255,255,255,.14);background:linear-gradient(135deg,#4c1d95,#7c3aed)}
+.th3:nth-child(2){background:linear-gradient(135deg,#a78bfa,#3b0f80);outline:2px solid #ede9fe;outline-offset:1px}
+.th3:nth-child(3){background:linear-gradient(135deg,#1b1033,#6d28d9)}
+.th3 span{position:absolute;left:5px;bottom:3px;font-size:.6rem;font-weight:800;color:#fff}
+.tt{font-size:.72rem;padding:5px 8px;border-radius:7px;border:1px solid var(--line);color:#cfcbd9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tt.on{border-color:#a78bfa;background:rgba(167,139,250,.16);color:#fff}
+.id-ic{align-self:center;width:64px;height:64px;border-radius:18px;display:grid;place-items:center;background:linear-gradient(135deg,rgba(124,58,237,.35),rgba(124,58,237,.08));border:1px solid rgba(167,139,250,.35);color:#ddd6fe;box-shadow:0 0 18px -4px rgba(167,139,250,.6);animation:pulse 3s ease-in-out infinite}
+.id-ic svg{width:32px;height:32px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:980px){.need{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.need{grid-template-columns:1fr}}
+
+/* objetivo */
+.obj{margin:0 0 130px}
+.obj-card{position:relative;overflow:hidden;border:1px solid rgba(167,139,250,.35);border-radius:24px;padding:34px 32px 30px;background:radial-gradient(520px 260px at 0 0,rgba(124,58,237,.35),transparent 70%),radial-gradient(380px 220px at 100% 0,rgba(255,0,0,.14),transparent 70%),var(--card);backdrop-filter:blur(8px);box-shadow:0 40px 90px -45px rgba(124,58,237,.65)}
+.obj-top{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.obj-k,.obj-l{display:block;color:#cfcbd9;font-size:1rem}
+.obj-n{font-family:"Manrope",sans-serif;font-weight:800;font-size:clamp(4rem,14vw,8rem);line-height:.95;letter-spacing:-.05em;background:linear-gradient(120deg,#fff 10%,#c4b5fd 55%,#7c3aed);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;margin:6px 0}
+.obj-n span{font-size:.35em;letter-spacing:-.02em;margin-left:.12em}
+.obj-ed{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:.75rem;font-weight:700;color:#cfcbd9}
+.obj-ed img{width:58px;height:58px;border-radius:16px;box-shadow:0 14px 34px -12px rgba(255,0,0,.7)}
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:26px;align-items:end}
+.tier{border:1px solid var(--line);border-radius:16px;padding:16px;background:rgba(255,255,255,.03);display:flex;flex-direction:column;gap:2px}
+.tier:nth-child(1){min-height:120px}.tier:nth-child(2){min-height:145px}.tier.top{min-height:170px;border-color:rgba(167,139,250,.6);background:linear-gradient(160deg,rgba(124,58,237,.3),rgba(124,58,237,.05))}
+.tier small{color:var(--pur);font-weight:700;font-size:.75rem}
+.tier b{font-family:"Manrope",sans-serif;font-weight:800;font-size:1.7rem;letter-spacing:-.03em}
+.tier span{color:var(--muted);font-size:.84rem;margin-top:auto}
+.gauge{position:relative;margin:34px 0 64px}
+.g-track{position:relative;height:14px;border-radius:14px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 calc(20% - 2px),transparent calc(20% - 2px) 20%)}
+.g-goal{position:absolute;inset:0;border-radius:14px;border:1px dashed rgba(196,181,253,.55)}
+.g-now{position:absolute;left:0;top:0;bottom:0;border-radius:14px;background:linear-gradient(90deg,#4c1d95,#a78bfa);box-shadow:0 0 18px rgba(167,139,250,.6)}
+.obj.in .g-now{animation:gfill 1.6s cubic-bezier(.2,.7,.2,1) both}
+@keyframes gfill{from{width:0}}
+.g-pin{position:absolute;top:-5px;width:24px;height:24px;margin-left:-12px;background:#c4b5fd;-webkit-mask:var(--spk) center/contain no-repeat;mask:var(--spk) center/contain no-repeat}
+.g-pin.big{width:34px;height:34px;top:-10px;margin-left:-17px;background:#fff;filter:drop-shadow(0 0 8px #a78bfa)}
+.g-mk{position:absolute;top:24px;transform:translateX(-50%);text-align:center;white-space:nowrap}
+.g-mk.g-end{transform:translateX(-100%);text-align:right}
+.g-mk.g-start{transform:none;text-align:left}
+.g-mk b{display:block;font-size:.95rem}
+.g-mk small{color:var(--muted);font-size:.75rem}
+.levers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.levers div{border-top:1px solid var(--line);padding-top:12px}
+.levers b{display:block;font-size:.95rem;margin-bottom:2px}
+.levers b::before{content:"↑ ";color:var(--pur)}
+.levers span{color:var(--muted);font-size:.86rem}
+@media (max-width:640px){.obj-card{padding:26px 20px 24px}.obj-ed img{width:44px;height:44px}.levers,.tiers{grid-template-columns:1fr}.tier{min-height:0!important}.g-mk small{display:none}.g-mk b{font-size:.75rem}.g-mk.g-start{display:none}}
+
+/* de qué me encargaría */
+.services{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-bottom:56px}
+.svc{border:1px solid var(--line);border-radius:16px;padding:26px;background:var(--card);backdrop-filter:blur(8px);transition:border-color .25s,transform .3s;display:flex;flex-direction:column}
+.svc:hover{border-color:#3b3350;transform:translateY(-3px)}
+.svc .ico{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;margin-bottom:14px;background:linear-gradient(135deg,rgba(124,58,237,.35),rgba(124,58,237,.08));border:1px solid rgba(167,139,250,.35);color:#ddd6fe}
+.svc .ico svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.svc b{display:block;margin-bottom:4px}
+.svc span{color:var(--muted);font-size:.9rem}
+.svc ul{margin:14px 0 0;padding:14px 0 0;border-top:1px solid var(--line);list-style:none;display:grid;gap:8px}
+.svc li{position:relative;padding-left:18px;font-size:.85rem;color:#dcd8e6;line-height:1.4}
+.svc li::before{content:"";position:absolute;left:0;top:.35em;width:9px;height:9px;background:var(--pur);-webkit-mask:var(--spk) center/contain no-repeat;mask:var(--spk) center/contain no-repeat}
+@media (max-width:980px){.services{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.services{grid-template-columns:1fr}}
+.card-glow{background-image:radial-gradient(280px circle at var(--cx,50%) var(--cy,-60%),rgba(124,58,237,.16),transparent 70%)}
+
+/* reporte semanal */
+.rep{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:36px;align-items:center;margin:20px 0 90px;padding:34px;border:1px solid var(--line);border-radius:24px;background:radial-gradient(460px 240px at 100% 0,rgba(124,58,237,.25),transparent 70%),var(--card);backdrop-filter:blur(8px)}
+.rep-txt h3{font-family:"Manrope",sans-serif;font-weight:800;font-size:1.6rem;letter-spacing:-.03em;line-height:1.15;margin:0 0 10px}
+.rep-txt p{color:var(--muted);margin:0 0 18px}
+.rep-txt ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.rep-txt li{position:relative;padding-left:20px;font-size:.92rem;color:#dcd8e6}
+.rep-txt li b{color:var(--text)}
+.rep-txt li::before{content:"";position:absolute;left:0;top:.35em;width:10px;height:10px;background:var(--pur);-webkit-mask:var(--spk) center/contain no-repeat;mask:var(--spk) center/contain no-repeat}
+.rep-doc{border:1px solid rgba(255,255,255,.14);border-radius:18px;background:#0e0c14;padding:18px;display:grid;gap:14px;box-shadow:0 30px 70px -30px rgba(124,58,237,.7);transform:rotate(1.2deg);transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.rep:hover .rep-doc{transform:rotate(0) translateY(-4px)}
+.rd-h{display:flex;align-items:center;gap:10px}
+.rd-h img{width:34px;height:34px;border-radius:10px}
+.rd-h b{display:block;font-size:.95rem}.rd-h small{color:var(--muted);font-size:.75rem}
+.rd-tag{margin-left:auto;font-size:.66rem;font-weight:700;padding:3px 9px;border-radius:999px;border:1px solid var(--line);color:var(--muted)}
+.rd-gl{display:flex;justify-content:space-between;font-size:.76rem;color:var(--muted);margin-bottom:6px}.rd-gl b{color:#ddd6fe}
+.rd-bar{height:9px;border-radius:9px;background:rgba(255,255,255,.08);overflow:hidden}.rd-bar i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#4c1d95,#a78bfa)}
+.rep.in .rd-bar i{animation:gfill 1.6s cubic-bezier(.2,.7,.2,1) both}
+.rd-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.rd-kpis div{border:1px solid var(--line);border-radius:10px;padding:8px}
+.rd-kpis small{display:block;color:var(--muted);font-size:.64rem;line-height:1.2;margin-bottom:3px}
+.rd-kpis b{font-size:.85rem;color:#ede9fe}
+.rd-sp span{display:block;font-size:.7rem;color:var(--muted);margin-bottom:6px}
+.rd-bars{display:flex;align-items:flex-end;gap:6px;height:56px}.rd-bars i{flex:1;border-radius:4px 4px 2px 2px;background:linear-gradient(180deg,#a78bfa,#4c1d95)}
+.rd-notes{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.rd-notes div{border-radius:10px;padding:9px 10px;background:rgba(167,139,250,.1)}
+.rd-notes small{display:block;font-size:.66rem;font-weight:700;color:#a78bfa;margin-bottom:2px}
+.rd-notes div:first-child small{color:#4ade80}
+.rd-notes span{font-size:.76rem;color:#dcd8e6;line-height:1.35}
+@media (max-width:820px){.rep{grid-template-columns:1fr;padding:24px 18px}.rep-doc{transform:none}.rd-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:420px){.rd-notes{grid-template-columns:1fr}}
+
+/* herramientas */
+.tools{margin:0 0 130px;text-align:center}
+.tools>b{display:block;color:var(--muted);font-weight:600;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.chip{padding:11px 22px;border-radius:999px;font-weight:700;font-size:.95rem;color:#ece9f6;border:1px solid rgba(255,255,255,.16);background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.025));backdrop-filter:blur(14px);box-shadow:inset 0 1px 0 rgba(255,255,255,.12);transition:transform .25s,border-color .25s,box-shadow .25s}
+.chip:hover{transform:translateY(-3px);border-color:var(--pur);box-shadow:0 14px 30px -16px rgba(124,58,237,.8),inset 0 1px 0 rgba(255,255,255,.14)}
+
+/* cómo trabajo */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:26px;margin-bottom:130px;counter-reset:s}
+.step{border-top:1px solid var(--line);padding-top:14px;counter-increment:s}
+.step::before{content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1px solid var(--pur);color:var(--pur);font-size:.85rem;margin-bottom:10px;transition:background .3s,color .3s}
+.step:hover::before{background:var(--pur2);color:#fff}
+.step b{display:block}
+.step span{color:var(--muted);font-size:.88rem}
+@media (max-width:860px){.steps{grid-template-columns:repeat(2,1fr)}}
+
+/* sobre mí */
+.xp{margin:0 0 130px;border-left:1px solid var(--line);padding-left:26px;display:grid;gap:34px}
+.job{position:relative}
+.job::before{content:"";position:absolute;left:-33px;top:5px;width:13px;height:13px;background:var(--pur);-webkit-mask:var(--spk) center/contain no-repeat;mask:var(--spk) center/contain no-repeat}
+.job small{color:var(--pur);font-weight:600;font-size:.8rem}
+.job b{display:block;font-size:1.05rem;margin:2px 0 4px}
+.job span{color:var(--muted);font-size:.92rem;display:block;max-width:640px}
+
+.js .rv{opacity:0;transform:translateY(20px);filter:blur(5px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1),filter .9s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none;filter:none}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes pulse{50%{opacity:.35}}
+:focus-visible{outline:2px solid var(--pur);outline-offset:3px}
+@media (max-width:560px){.nr .lk{display:none}.btn.ghost{margin:10px 0 0}.hs.big{right:5%;top:-14px;width:34px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.cv-p{stroke-dashoffset:0}.js .rv{opacity:1;transform:none;filter:none}#pg{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ede9fe"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs><symbol id="sp" viewBox="0 0 100 100"><path d="M50 0C54 40 60 46 100 50C60 54 54 60 50 100C46 60 40 54 0 50C40 46 46 40 50 0Z"/></symbol></svg>
+<div id="pg"></div>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i><svg class="bgs a" viewBox="0 0 100 100"><use href="#sp"/></svg><svg class="bgs b" viewBox="0 0 100 100"><use href="#sp"/></svg><svg class="bgs c" viewBox="0 0 100 100"><use href="#sp"/></svg></div>
+
+<main>
+<nav>
+  <div class="logo"><i><svg class="ic" viewBox="0 0 100 100"><use href="#sp"/></svg></i> CarlosRv</div>
+  <div class="nr"><a class="lk" href="#objetivo">Objetivo</a><a class="lk" href="#proceso">Cómo trabajo</a><a class="lk" href="#sobre-mi">Sobre mí</a></div>
+</nav>
+
+<section class="hero">
+  <div class="lockup" aria-label="CarlosRv para ELDED"><div class="lk-t lk-me" title="Carlos Villarreal"><svg viewBox="0 0 100 100" role="img" aria-label="Logo CV de Carlos Villarreal"><path class="cv-p" pathLength="100" d="M54 67 A23 23 0 1 1 54 33 L67 66 L81 29"/></svg></div><span class="lk-x">×</span><div class="lk-t lk-ed"><img src="elded-logo.png" alt="Logo de ELDED"></div></div>
+  <div class="badge"><b></b> Propuesta para ELDED · Diciembre 2026</div>
+  <h1><span>Me encargo de la estrategia y producción</span><span>para que tú te enfoques en <em>crear</em>.</span></h1>
+  <p>Me encargo de manejar tus canales y llevarlos al siguiente nivel en <b>2027</b>: ideas, títulos, miniaturas, publicación y un reporte cada semana. Todo con datos, calendario y un equipo trabajando en orden.</p>
+  <div class="hs big" aria-hidden="true"><svg class="ic" viewBox="0 0 100 100"><use href="#sp"/></svg></div>
+  <div class="hs t t1" aria-hidden="true"><svg class="ic" viewBox="0 0 100 100"><use href="#sp"/></svg></div>
+  <div class="hs t t2" aria-hidden="true"><svg class="ic" viewBox="0 0 100 100"><use href="#sp"/></svg></div>
+  <div class="hs t t3" aria-hidden="true"><svg class="ic" viewBox="0 0 100 100"><use href="#sp"/></svg></div>
+</section>
+
+<div class="board rv" aria-label="Cómo llevaría cada video">
+  <div class="bar-top"><i></i><i></i><i></i><span>Todos tus canales · cada video, de la idea a todas tus redes</span></div>
+  <div class="flow">
+    <div class="st" style="--dl:0s"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg><small>1</small></i><b>Ideas y sugerencias de videos</b><span>Basadas en las tendencias del momento</span><em>Cada lunes</em></div>
+    <div class="st" style="--dl:.8s"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h11M4 18h7"/></svg><small>2</small></i><b>Títulos virales</b><span>Títulos que aseguren el éxito del video</span><em>3 opciones · CTR</em></div>
+    <div class="st" style="--dl:1.6s"><i><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5-5-8 8"/></svg><small>3</small></i><b>Miniaturas</b><span>Conceptos claros para el diseñador</span><em>3 versiones · A/B</em></div>
+    <div class="st" style="--dl:2.4s"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M4 20h16"/></svg><small>4</small></i><b>Subir videos</b><span>Descripción, capítulos y pantallas finales</span><em>Programado a tiempo</em></div>
+    <div class="st" style="--dl:3.2s"><i><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 9.5v5l4-2.5z"/></svg><small>5</small></i><b>Reels y TikTok</b><span>Clips verticales de cada video largo</span><em>3 a 5 clips</em></div>
+  </div>
+  <div class="chans"><span><b></b>YouTube</span><span><b></b>Shorts</span><span><b></b>Instagram Reels</span><span><b></b>TikTok</span></div>
+  <div class="rm-foot"><span>Meta: todos tus canales al día, incluyendo Reels y TikTok</span><b>▲ medido cada semana</b></div>
+</div>
+
+<section id="lo-que-buscas">
+  <h2>Así trabajaría tu canal</h2>
+  <p class="sub">Si estuviera a cargo de tus canales, me enfocaría en cuatro cosas cada semana: subir cada video a tiempo, tener ideas listas, proponer miniaturas que ganen el clic y escribir títulos que den ganas de verlos.</p>
+  <div class="need">
+    <div class="nd rv"><div class="nd-v"><div class="up-ch"><img src="elded-logo.png" alt="">ELDED</div><div class="up"><span>DEDsafio · Ep. 4.mp4</span><span>Programado</span></div><div class="upb"><i></i></div><span class="okk">✓ Vie 18:00 · descripción, capítulos y pantalla final</span></div>
+      <div class="nd-b"><b>Subir videos</b><p>Cada video publicado completo y a tiempo.</p><ul><li>Programado en el mejor horario</li><li>Descripción, etiquetas y capítulos</li><li>Pantallas finales y listas de reproducción</li></ul></div></div>
+    <div class="nd rv"><div class="nd-v"><span class="id-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg></span></div>
+      <div class="nd-b"><b>Ideas y sugerencias para videos</b><p>Un banco de ideas listo cada semana.</p><ul><li>Basadas en datos y tendencias</li><li>Para cada pilar: eventos, series, Shorts</li><li>Con gancho y título propuesto</li></ul></div></div>
+    <div class="nd rv"><div class="nd-v"><div class="thr"><div class="th3"><span>A</span></div><div class="th3"><span>B ✓</span></div><div class="th3"><span>C</span></div></div><span class="okk" style="color:#ddd6fe">3 versiones por video · gana la de más clics</span></div>
+      <div class="nd-b"><b>Ideas para miniaturas</b><p>Bocetos claros para que el diseñador no adivine.</p><ul><li>3 conceptos por video</li><li>Pruebas A/B con Test &amp; Compare</li><li>Guía de estilo del canal</li></ul></div></div>
+    <div class="nd rv"><div class="nd-v"><div class="tt">Invité a 100 streamers a…</div><div class="tt on">¿Quién sobrevive al DEDsafio? ✓</div><div class="tt">El reto más difícil de…</div></div>
+      <div class="nd-b"><b>Títulos virales</b><p>Títulos que dan ganas de hacer clic y de compartir, sin engañar.</p></div></div>
+  </div>
+</section>
+
+<section id="objetivo" class="obj rv">
+  <h2>Objetivo</h2>
+  <p class="sub">Tres escalones, cada uno más alto que el anterior, hasta llegar al millón.</p>
+  <div class="obj-card">
+    <div class="obj-top">
+      <div><span class="obj-k">Objetivo 2027</span><div class="obj-n">1<span>millón</span></div><span class="obj-l">de vistas en tus videos</span></div>
+      <div class="obj-ed"><img src="elded-logo.png" alt=""><span>ELDED</span></div>
+    </div>
+    <div class="tiers">
+      <div class="tier"><small>Primera meta</small><b>250 mil</b><span>Recuperar una media de 250 mil visualizaciones por video</span></div>
+      <div class="tier"><small>Segunda meta</small><b>500 mil</b><span>Subir la media a 500 mil visualizaciones por video</span></div>
+      <div class="tier top"><small>Objetivo 2027</small><b>1 millón</b><span>Videos que alcancen el millón de visualizaciones</span></div>
+    </div>
+    <div class="gauge" aria-label="Escala de vistas por video: hoy unas 45 mil, primera meta 250 mil, segunda 500 mil, objetivo 1 millón">
+      <div class="g-track"><i class="g-now" style="width:4.5%"></i><i class="g-goal"></i></div>
+      <i class="g-pin" style="left:25%"></i><i class="g-pin" style="left:50%"></i><i class="g-pin big" style="left:100%"></i>
+      <div class="g-mk g-start" style="left:0"><b>~45 mil</b><small>Hoy (estimado)</small></div>
+      <div class="g-mk" style="left:25%"><b>250 mil</b><small>1.ª meta</small></div>
+      <div class="g-mk" style="left:50%"><b>500 mil</b><small>2.ª meta</small></div>
+      <div class="g-mk g-end" style="left:100%"><b>1 millón</b><small>2027</small></div>
+    </div>
+    <div class="levers">
+      <div><b>Más clics</b><span>Títulos y miniaturas que hagan que tus 3.6M vuelvan a entrar.</span></div>
+      <div><b>Mejores ideas</b><span>Videos basados en lo que está en tendencia esa semana.</span></div>
+      <div><b>Audiencia nueva</b><span>Reels, TikTok y Shorts que lleven gente al video completo.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="servicios">
+  <h2>De qué me encargaría</h2>
+  <p class="sub">Cuatro áreas de trabajo. Tú creas; yo me ocupo de que cada video llegue a más gente.</p>
+  <div class="services">
+    <div class="svc card-glow rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></div><b>Estrategia y crecimiento</b><span>Un plan de crecimiento para cada canal.</span>
+      <ul><li>Metas claras por canal y seguimiento</li><li>Detectar qué funciona en cada video</li><li>Encontrar tendencias y formatos nuevos</li></ul></div>
+    <div class="svc card-glow rv"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><b>Planeación y producción</b><span>De la idea a la publicación, sin improvisar.</span>
+      <ul><li>Calendario de publicación y nuevas ideas</li><li>Coordinar cada video de inicio a fin</li><li>Adaptar el contenido a Shorts y otras redes</li></ul></div>
+    <div class="svc card-glow rv"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5M17 11a3 3 0 1 0 0-6M21 20c0-2-1-4-4-5"/></svg></div><b>Equipo y procesos</b><span>Editores coordinados y entregas a tiempo.</span>
+      <ul><li>Tareas, prioridades y fechas de entrega</li><li>Revisar calidad y cuidar el estilo del canal</li><li>Procesos más ordenados y eficientes</li></ul></div>
+    <div class="svc card-glow rv"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg></div><b>Optimización en YouTube</b><span>Que cada video rinda más.</span>
+      <ul><li>Mejores títulos y miniaturas</li><li>Analizar CTR, retención y vistas</li><li>Medir resultados y proponer mejoras</li></ul></div>
+  </div>
+  <div class="rep rv" id="reporte">
+    <div class="rep-txt">
+      <h3>Cada semana sabrás cómo va todo</h3>
+      <p>Todos los lunes te entrego un reporte corto y claro: qué se publicó, cómo le fue y qué sigue. Sin tener que abrir YouTube Studio.</p>
+      <ul>
+        <li><b>Resultados:</b> vistas, CTR y retención de cada video</li>
+        <li><b>Avance a la meta:</b> qué tan cerca estamos de las 250 mil</li>
+        <li><b>Todas tus redes:</b> YouTube, Shorts, Reels y TikTok</li>
+        <li><b>Lo que sigue:</b> ideas, títulos y miniaturas de la semana</li>
+      </ul>
+    </div>
+    <div class="rep-doc" aria-label="Ejemplo de reporte semanal">
+      <div class="rd-h"><img src="elded-logo.png" alt=""><div><b>Reporte semanal</b><small>Lunes · Semana 1</small></div><span class="rd-tag">Ejemplo</span></div>
+      <div class="rd-goal"><div class="rd-gl"><span>Media de vistas por video</span><b>Meta 250 mil</b></div><div class="rd-bar"><i style="width:38%"></i></div></div>
+      <div class="rd-kpis">
+        <div><small>Videos publicados</small><b>3</b></div>
+        <div><small>CTR promedio</small><b>▲ mejor</b></div>
+        <div><small>Retención</small><b>▲ mejor</b></div>
+        <div><small>Reels y TikTok</small><b>12 clips</b></div>
+      </div>
+      <div class="rd-sp"><span>Vistas por día</span><div class="rd-bars"><i style="height:40%"></i><i style="height:52%"></i><i style="height:46%"></i><i style="height:64%"></i><i style="height:58%"></i><i style="height:80%"></i><i style="height:92%"></i></div></div>
+      <div class="rd-notes"><div><small>✓ Funcionó</small><span>Miniatura B ganó la prueba A/B</span></div><div><small>→ Esta semana</small><span>Nueva temporada y 3 ideas en tendencia</span></div></div>
+    </div>
+  </div>
+  <div class="tools">
+    <b>Herramientas</b>
+    <div class="chips"><span class="chip">YouTube Studio</span><span class="chip">vidIQ</span><span class="chip">Premiere Pro</span><span class="chip">Notion</span><span class="chip">Frame.io</span><span class="chip">Google Sheets</span><span class="chip">Figma</span></div>
+  </div>
+</section>
+
+<section id="proceso">
+  <h2>Cómo trabajo</h2>
+  <p class="sub">Un ciclo semanal, simple y medible.</p>
+  <div class="steps">
+    <div class="step rv"><b>Auditar</b><span>Reviso Studio y el catálogo para ver qué funciona y qué no.</span></div>
+    <div class="step rv"><b>Priorizar</b><span>Elegimos juntos las 2 o 3 apuestas con más impacto.</span></div>
+    <div class="step rv"><b>Producir</b><span>Briefs claros para edición, miniaturas y títulos.</span></div>
+    <div class="step rv"><b>Probar</b><span>Publicamos con pruebas A/B y horarios definidos.</span></div>
+    <div class="step rv"><b>Medir</b><span>Reporte cada lunes: qué aprendimos y qué sigue.</span></div>
+  </div>
+</section>
+
+<section id="sobre-mi">
+  <h2>Sobre mí</h2>
+  <p class="sub">Por qué puedo ayudarte con esto.</p>
+  <div class="xp">
+    <div class="job rv"><small>Más de 5 años</small><b>Editor de video para YouTube</b><span>He trabajado con canales de más de 5 millones de suscriptores. Sé cómo se construye un video para que la gente lo termine de ver.</span></div>
+    <div class="job rv"><small>Lo que aprendí</small><b>Leer la retención y a la audiencia</b><span>Editando aprendí a ver en qué segundo se va la gente y por qué. Eso es justo lo que se necesita para manejar un canal como producto.</span></div>
+    <div class="job rv"><small>Mi trabajo</small><b>Reels, antes y después, y proyectos</b><span>Puedes ver ejemplos de mi edición en mi portafolio.</span><a class="btn ghost" style="margin:14px 0 0" href="https://claude.ai/artifact/KxQrAgAAZjffLim9kxR8Ut" target="_blank" rel="noopener">Ver mi portafolio de edición</a></div>
+  </div>
+</section>
+
+<footer><span class="fl"><img src="elded-logo.png" alt="">Propuesta preparada por CarlosRv para ELDED · 2026</span></footer>
+</main>
+
+<script>
+document.documentElement.classList.add("js");
+{
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll(".rv").forEach((el,i)=>{el.style.transitionDelay=(i%4)*80+"ms";io.observe(el)});
+  const pg=document.getElementById("pg");
+  addEventListener("scroll",()=>{const h=document.documentElement;pg.style.transform="scaleX("+(h.scrollTop/(h.scrollHeight-h.clientHeight||1))+")"},{passive:true});
+  addEventListener("pointermove",e=>{document.body.style.setProperty("--mx",e.clientX+"px");document.body.style.setProperty("--my",e.clientY+"px")},{passive:true});
+  document.querySelectorAll(".card-glow").forEach(c=>c.addEventListener("pointermove",e=>{const r=c.getBoundingClientRect();c.style.setProperty("--cx",e.clientX-r.left+"px");c.style.setProperty("--cy",e.clientY-r.top+"px")}));
+}
+</script>
+</body>
+</html>
